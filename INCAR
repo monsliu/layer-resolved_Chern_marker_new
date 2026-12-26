@@ -1,0 +1,38 @@
+SYSTEM = AA-bilayer MnPSe3 intralayer-AFM interlayer-AFM relax U
+
+PREC = Accurate
+ENCUT = 520
+EDIFF = 1E-6
+EDIFFG = -1E-2
+NELM = 120
+
+ISMEAR = 0
+SIGMA = 0.05
+
+ISPIN = 2
+MAGMOM = 5 -5 -5 5  4*0  12*0
+
+LDAU = .TRUE.
+LDAUTYPE = 2
+LDAUL = 2 -1 -1
+LDAUU = 4.0 0.0 0.0
+LDAUJ = 0.0 0.0 0.0
+LMAXMIX = 4
+
+IBRION = 2
+NSW = 200
+ISIF = 2
+POTIM = 0.3
+
+GGA = PE
+IVDW = 12
+
+LASPH = .TRUE.
+ADDGRID = .TRUE.
+LREAL = Auto
+
+ISYM = 0
+
+LCHARG = .TRUE.
+LWAVE = .TRUE.
+LORBIT = 11
